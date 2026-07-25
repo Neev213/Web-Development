@@ -1,3 +1,0 @@
-hello from Node.js!
-
-Hello from Neev!
