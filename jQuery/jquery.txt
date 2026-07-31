@@ -1,0 +1,13 @@
+$(document).ready(function(){     ready method used when script src is used in the head section, 
+                                   it finds if the code is ready to print this fuction. 
+    $("h1").css("color", "red");
+}) ;
+
+
+$("h1").css("color", "green"); change color of h1
+
+$("h1").addClass("class name"); 
+$("h1").remove("class name");  
+$("buttom").text("<en>Hey</en>");  changing the text of button
+
+$("a").attr("href", "value");  setting attribute

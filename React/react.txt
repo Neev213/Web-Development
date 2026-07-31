@@ -1,0 +1,22 @@
+"npm run dev" to restart the server if closed
+
+component = they are block of codes written in java script and HTML 
+  a         re then imported in the App.jsx
+
+props= read-only property that are shared btw component
+       A parent comp can send data to a child comp.
+       <Component key=value />
+PropTypes = a mechanism that ensure thhat the passed value
+            is od the correct datatypes
+            age: PropTypes.number
+COnditional rendering = allows you to control what gets rendered
+            in your appplication  based on certain condition
+            (show, hide, or change components)
+
+React hook = special function that allows funcitonal comp
+             to use rrect features without writing class comp
+             (useState, useEffect and more)
+
+useState = A reat hook that allows the creation of a stateful variable
+  AND a setter function to update its value in the virtual DOM
+  [name, setName]

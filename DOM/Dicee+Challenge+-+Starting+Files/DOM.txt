@@ -1,0 +1,71 @@
+changing HTML text through js : heading.innerHTML = "Good Bye";
+document.querySelector("h1").textContent;
+
+change color : heading.style.color = "red";
+
+document.querySelector("input").click(); = select thing and make them do things
+
+setting a property to an object : object.property = "";
+
+car.colour = "red";
+
+property : 
+  innerHTML
+  style
+  firstChild
+
+
+Methods:
+    click()
+    appendChild()
+    setAttribute()
+car.drive(); car will move
+
+Get ELemnts :
+    document.getElementByTagName("li");
+    document.getElementByTagName("li")[2].style.color = "purple"; array at index 2
+
+document.querySelector("#list a");  parent child or hierarchial selector
+document.querySelector("li.item");  selecting an element which both have li and class = item
+
+
+Add / remove / toggle class to our element :
+    document.querySelector("button").classList.add("invisibility");
+
+attribute: classes, etc
+    document.querySelector("a").attribute;
+    ex: href
+
+    document.querySelector("a").setAttribute("href", "https://www.bing.com");
+
+addEventListner(type, response(){
+
+});
+
+    ex: $0.addEventListner("click", function(){
+
+    });
+
+    function respondToClick(){
+        console.log("I got clicked");
+    }
+
+    this : is used to find which button is clicked
+
+Constructir function : takes a number of input
+    function BellBoy (name, age, x, y){
+        this.name = name;
+
+        this.age = age;
+        this.moveSuitcase = function(){
+            alert();
+            pickUpSuitcase();
+            move();
+        }
+
+
+
+
+    }
+
+    var bellBoy1 = new BellBoy("Timmy", 19, true, );

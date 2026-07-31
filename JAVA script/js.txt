@@ -1,0 +1,11 @@
+alert("message"); = to pop a alert message.
+idiomatic.js = github.
+
+prompt("Question"); = an input alert
+
+Variable :
+'var' or 'let' = to store data;
+ex: var myName = "Neev";
+
+variable length:
+    myName.length; = 4  // For Neev

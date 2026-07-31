@@ -1,0 +1,7 @@
+Json = its away to format data that can be sent over the internet in readable and more efficient way
+
+JS object -> Json:
+    const jsonData = JSON.stringify(data);
+
+JSON -> JS Object:
+    const data = JSON.parse(jsonData);
